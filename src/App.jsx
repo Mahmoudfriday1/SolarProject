@@ -26,9 +26,7 @@ const SolarProject = () => {
               className="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-500"
             />
             <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-6 text-right">
-              <span className="bg-yellow-500 text-slate-900 px-3 py-1 rounded-full text-sm font-bold flex items-center gap-2 w-fit">
-                <ImageIcon className="w-4 h-4" /> نموذج توضيحي للمشروع
-              </span>
+
             </div>
           </div>
         </div>
