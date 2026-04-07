@@ -21,7 +21,7 @@ const SolarProject = () => {
         <div className="max-w-4xl mx-auto mb-10 overflow-hidden rounded-2xl border-4 border-slate-800 shadow-2xl bg-slate-800">
           <div className="relative group">
             <img 
-              src="./public/Gemini_Generated_Image_83ij5v83ij5v83ij.png" 
+              src="/Gemini_Generated_Image_83ij5v83ij5v83ij.png"
               alt="Solar Charging Project" 
               className="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-500"
             />
